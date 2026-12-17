@@ -63,3 +63,7 @@ Tested with opencode 2.5.1, Claude Code 2.1.330 and Codex CLI 0.159–0.177. The
 ```bash
 python3 -m unittest discover -s tests
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).

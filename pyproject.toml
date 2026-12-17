@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Import Claude Code and Codex sessions into opencode"
 readme = "README.md"
 requires-python = ">=3.8"
+license = {text = "MIT"}
 
 [project.scripts]
 opencode-importer = "opencode_importer.__main__:main"
