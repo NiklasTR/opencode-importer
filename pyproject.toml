@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opencode-importer"
+version = "0.1.0"
+description = "Import Claude Code and Codex sessions into opencode"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+opencode-importer = "opencode_importer.__main__:main"
+
+[tool.setuptools]
+packages = ["opencode_importer"]
